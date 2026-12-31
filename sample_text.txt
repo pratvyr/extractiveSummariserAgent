@@ -1,0 +1,1 @@
+Deep sleep cuts current. The board wakes on a timer. Battery life improves.
